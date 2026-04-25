@@ -35,5 +35,11 @@ namespace PlantHierarchy
 			Height += 0.1;
 			Console.WriteLine($"{Name} цветет и растет! Новая высота: {Height:F2} м");
 		}
+
+		public static Flower operator * (Flower f, double m)
+		{
+			f.Height *= m;
+			return f;
+		}
 	}
 }

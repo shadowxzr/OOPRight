@@ -23,5 +23,15 @@ namespace PlantHierarchy
 		}
 
 		public abstract void Grow();
+
+		public static bool operator > (Plant a, Plant b)
+		{
+			return a.Height > b.Height;
+		}
+
+		public static bool operator < (Plant a, Plant b)
+		{
+			return a.Height < b.Height;
+		}
 	}
 }
