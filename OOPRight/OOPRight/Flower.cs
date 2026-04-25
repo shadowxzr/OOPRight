@@ -16,11 +16,7 @@ namespace salfetka5
 		private double _soilMoisture;
 		private bool _isBlooming;
 
-		public string Name
-		{
-			get { return _name; }
-			set { _name = string.IsNullOrWhiteSpace(value) ? "Неизвестно" : value; }
-		}
+		public string Name { get; set; }
 
 		public string Species
 		{
