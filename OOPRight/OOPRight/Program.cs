@@ -67,6 +67,7 @@ namespace PlantHierarchy
 
 			Console.WriteLine(rose > tulip ? "роза выше" : "тюльпан выше");
 
+			//умножение
 			rose = rose * 2;
 			Console.WriteLine($"Роза выросла на {rose.Height}м");
 
