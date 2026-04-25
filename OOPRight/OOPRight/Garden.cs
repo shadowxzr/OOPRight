@@ -29,21 +29,21 @@ public class Garden<T> where T : Plant, IWaterable
 	}
 
 	// полить всё
-	public void WaterAll(double amount)
-	{
-		Console.WriteLine($"\n полив всех растений в саду ({amount}л) ");
+	//public void WaterAll(double amount)
+	//{
+	//	Console.WriteLine($"\n полив всех растений в саду ({amount}л) ");
 
-		if (Plants.Count == 0)
-		{
-			Console.WriteLine(" в саду нет растений ");
-			return;
-		}
+	//	if (Plants.Count == 0)
+	//	{
+	//		Console.WriteLine(" в саду нет растений ");
+	//		return;
+	//	}
 
-		foreach (var plant in Plants)
-		{
-			plant.Water(amount); // позднее связывание
-		}
-	}
+	//	foreach (var plant in Plants)
+	//	{
+	//		plant.Water(amount); // позднее связывание
+	//	}
+	//}
 
 	// поиск по высоте
 	public List<T> FindByHeight(double max)

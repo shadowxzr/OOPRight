@@ -65,8 +65,12 @@ namespace PlantHierarchy
 			Console.WriteLine($" всего цветов: {Garden<Flower>.TotalPlants}");
 			Console.WriteLine($" всего деревьев: {Garden<Tree>.TotalPlants}");
 
-			// Обратите внимание: статическое поле разное для разных типов T!
-			// Garden<Flower>.TotalPlants и Garden<Tree>.TotalPlants - это разные счетчики
+			Console.WriteLine(rose > tulip ? "роза выше" : "тюльпан выше");
+
+			rose = rose * 2;
+			Console.WriteLine($"Роза выросла на {rose.Height}м");
+
+			flowerGarden.WaterAll(2.0);
 		}
 	}
 }
